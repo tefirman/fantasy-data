@@ -4,6 +4,7 @@ player_id_sr,name,position,until
 00-0038977,Tank Dell,WR,5
 00-0037197,Isiah Pacheco,RB,14
 00-0041035,De'Zhaun Stribling,WR,11
+00-0041561,Carson Beck,QB,11
 00-0040870,Ja'Kobi Lane,WR,6
 00-0036139,Rico Dowdle,RB,6
 00-0037664,Alec Pierce,WR,12
@@ -31,9 +32,7 @@ player_id_sr,name,position,until
 00-0038544,Quentin Johnston,WR,6
 00-0038120,Breece Hall,RB,6
 00-0038994,Jordan Addison,WR,13
-00-0039746,Will Shipley,RB,11
 41840,Tre' Harris,WR,6
-00-0039739,Roman Wilson,WR,11
 00-0031588,Stefon Diggs,WR,6
 00-0034827,DJ Moore,WR,6
 00-0035719,Deebo Samuel Sr.,WR,9
@@ -64,7 +63,7 @@ player_id_sr,name,position,until
 00-0034869,Sam Darnold,QB,11
 00-0040715,Cam Skattebo,RB,9
 00-0038393,Dontayvion Wicks,WR,11
-00-0039032,Tyjae Spears,RB,9
+00-0039032,Tyjae Spears,RB,14
 00-0041438,Carnell Tate,WR,9
 00-0040236,Kyle Monangai,RB,9
 00-0037247,George Pickens,WR,9
