@@ -34,7 +34,7 @@ player_id_sr,name,position,until
 41840,Tre' Harris,WR,6
 00-0031588,Stefon Diggs,WR,6
 00-0034827,DJ Moore,WR,6
-00-0035719,Deebo Samuel Sr.,WR,9
+00-0035719,Deebo Samuel Sr.,WR,13
 00-0033040,Tyreek Hill,WR,18
 00-0036988,Joshua Palmer,WR,6
 00-0036389,Jalen Hurts,QB,18
@@ -59,7 +59,7 @@ player_id_sr,name,position,until
 00-0037740,Garrett Wilson,WR,9
 00-0037545,Rashid Shaheed,WR,9
 00-0034869,Sam Darnold,QB,11
-00-0040715,Cam Skattebo,RB,9
+00-0040715,Cam Skattebo,RB,13
 00-0038393,Dontayvion Wicks,WR,14
 00-0039032,Tyjae Spears,RB,14
 00-0041438,Carnell Tate,WR,9
@@ -113,3 +113,9 @@ player_id_sr,name,position,until
 00-0040743,Tyler Shough,QB,17
 00-0035704,Drew Lock,QB,16
 00-0036919,Kenny Gainwell,RB,16
+00-0040719,Bhayshul Tuten,RB,13
+00-0038935,Brenton Strange,TE,13
+00-0038606,Parker Washington,WR,13
+00-0040705,Chimere Dike,WR,18
+00-0038608,Kayshon Boutte,WR,13
+00-0037741,Jahan Dotson,WR,13
