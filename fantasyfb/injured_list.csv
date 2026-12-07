@@ -40,7 +40,6 @@ player_id_sr,name,position,until
 00-0031381,Davante Adams,WR,14
 00-0035659,Terry McLaurin,WR,18
 00-0038905,Blake Grupe,K,18
-00-0039498,Harrison Mevis,K,18
 00-0040138,Jaylin Noel,WR,18
 00-0040134,Pat Bryant,WR,9
 00-0033307,Kendrick Bourne,WR,18
@@ -60,10 +59,7 @@ player_id_sr,name,position,until
 00-0041438,Carnell Tate,WR,9
 00-0040236,Kyle Monangai,RB,9
 00-0037247,George Pickens,WR,9
-00-0039811,MarShawn Lloyd,RB,14
 00-0040734,TreVeyon Henderson,RB,13
-00-0036261,Brandon Aiyuk,WR,18
-00-0038551,Kendre Miller,RB,18
 00-0035700,Josh Jacobs,RB,12
 00-0035289,Gardner Minshew II,QB,18
 00-0034775,Christian Kirk,WR,13
@@ -113,5 +109,7 @@ player_id_sr,name,position,until
 00-0038608,Kayshon Boutte,WR,13
 00-0037741,Jahan Dotson,WR,13
 00-0037801,KaVontae Turpin,WR,14
-00-0036410,Tee Higgins,WR,14
-00-0040506,Myles Price,WR,14
+00-0041027,Jeremiyah Love,RB,14
+00-0039384,Tyrone Tracy Jr.,RB,13
+00-0038555,Tank Bigsby,RB,13
+00-0037197,Isiah Pacheco,RB,13
