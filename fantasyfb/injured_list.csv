@@ -1,9 +1,9 @@
 player_id_sr,name,position,until
-00-0033553,James Conner,RB,13
+00-0033553,James Conner,RB,14
 00-0037563,Malik Davis,RB,18
 00-0038977,Tank Dell,WR,5
 00-0041035,De'Zhaun Stribling,WR,15
-00-0041561,Carson Beck,QB,13
+00-0041561,Carson Beck,QB,14
 00-0038041,Jake Ferguson,TE,14
 00-0040870,Ja'Kobi Lane,WR,6
 00-0036139,Rico Dowdle,RB,13
@@ -62,7 +62,7 @@ player_id_sr,name,position,until
 00-0040734,TreVeyon Henderson,RB,16
 00-0035700,Josh Jacobs,RB,12
 00-0035289,Gardner Minshew II,QB,18
-00-0034775,Christian Kirk,WR,13
+00-0034775,Christian Kirk,WR,14
 00-0035229,T.J. Hockenson,TE,10
 00-0030565,Geno Smith,QB,10
 00-0031236,Brandin Cooks,WR,10
@@ -75,7 +75,7 @@ player_id_sr,name,position,until
 00-0038797,Emanuel Wilson,RB,11
 00-0039299,George Holani,RB,16
 00-0041044,Zachariah Branch,WR,11
-00-0041104,Demond Claiborne,RB,13
+00-0041104,Demond Claiborne,RB,14
 00-0035993,Tyler Huntley,QB,18
 00-0038104,Tyquan Thornton,WR,18
 00-0036290,Cole Kmet,TE,18
@@ -107,9 +107,9 @@ player_id_sr,name,position,until
 00-0037741,Jahan Dotson,WR,13
 00-0037801,KaVontae Turpin,WR,14
 00-0041027,Jeremiyah Love,RB,14
-00-0039384,Tyrone Tracy Jr.,RB,13
-00-0038555,Tank Bigsby,RB,13
-00-0037197,Isiah Pacheco,RB,13
+00-0039384,Tyrone Tracy Jr.,RB,14
+00-0038555,Tank Bigsby,RB,14
+00-0037197,Isiah Pacheco,RB,14
 00-0036410,Tee Higgins,WR,13
 00-0039917,Michael Penix Jr.,QB,15
 00-0039901,Keon Coleman,WR,13
@@ -119,4 +119,3 @@ player_id_sr,name,position,until
 00-0032950,Carson Wentz,QB,13
 00-0038794,Jaleel McLaughlin,RB,13
 00-0023459,Aaron Rodgers,QB,18
-00-0035710,Daniel Jones,QB,14
