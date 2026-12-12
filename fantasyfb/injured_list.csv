@@ -14,7 +14,7 @@ player_id_sr,name,position,until
 00-0039874,Jaylen Wright,RB,3
 00-0041523,Caleb Douglas,WR,6
 00-0041496,Jonah Coleman,RB,6
-00-0034351,Dallas Goedert,TE,13
+00-0034351,Dallas Goedert,TE,14
 00-0039146,Jayden Reed,WR,18
 00-0039344,Jonathon Brooks,RB,12
 00-0040691,Jaxson Dart,QB,18
@@ -103,7 +103,7 @@ player_id_sr,name,position,until
 00-0038935,Brenton Strange,TE,13
 00-0038606,Parker Washington,WR,13
 00-0040705,Chimere Dike,WR,18
-00-0038608,Kayshon Boutte,WR,13
+00-0038608,Kayshon Boutte,WR,14
 00-0037741,Jahan Dotson,WR,13
 00-0037801,KaVontae Turpin,WR,14
 00-0041027,Jeremiyah Love,RB,14
@@ -116,5 +116,10 @@ player_id_sr,name,position,until
 00-0039811,MarShawn Lloyd,RB,13
 00-0040506,Myles Price,WR,14
 00-0039847,Theo Johnson,TE,13
-00-0032950,Carson Wentz,QB,13
+00-0032950,Carson Wentz,QB,14
 00-0038794,Jaleel McLaughlin,RB,13
+00-0040198,Ollie Gordon II,RB,14
+00-0040784,Quinshon Judkins,RB,14
+00-0036550,Rashod Bateman,WR,14
+00-0040131,Kyle Williams,WR,14
+00-0040215,Gavin Bartholomew,TE,14
