@@ -65,7 +65,7 @@ player_id_sr,name,position,until
 00-0034775,Christian Kirk,WR,14
 00-0035229,T.J. Hockenson,TE,10
 00-0030565,Geno Smith,QB,10
-00-0031236,Brandin Cooks,WR,10
+00-0031236,Brandin Cooks,WR,14
 00-0040583,Woody Marks,RB,11
 00-0038117,Wan'Dale Robinson,WR,18
 00-0038128,Malik Willis,QB,14
@@ -80,7 +80,7 @@ player_id_sr,name,position,until
 00-0038104,Tyquan Thornton,WR,18
 00-0036290,Cole Kmet,TE,18
 00-0039849,Marvin Harrison Jr.,WR,11
-00-0041568,Ty Simpson,QB,13
+00-0041568,Ty Simpson,QB,14
 00-0038933,Dalton Kincaid,TE,11
 00-0038134,Kenneth Walker III,RB,12
 00-0039451,Isaiah Williams,WR,11
@@ -112,9 +112,9 @@ player_id_sr,name,position,until
 00-0039901,Keon Coleman,WR,13
 00-0039811,MarShawn Lloyd,RB,14
 00-0040506,Myles Price,WR,14
-00-0039847,Theo Johnson,TE,13
+00-0039847,Theo Johnson,TE,14
 00-0032950,Carson Wentz,QB,14
-00-0038794,Jaleel McLaughlin,RB,13
+00-0038794,Jaleel McLaughlin,RB,14
 00-0040198,Ollie Gordon II,RB,14
 00-0040784,Quinshon Judkins,RB,14
 00-0036275,D'Andre Swift,RB,14
@@ -127,3 +127,5 @@ player_id_sr,name,position,until
 00-0041125,Seth McGowan,RB,14
 00-0036550,Rashod Bateman,WR,14
 00-0040215,Gavin Bartholomew,TE,14
+00-0038611,Chris Rodriguez Jr.,RB,14
+00-0040131,Kyle Williams,WR,14
