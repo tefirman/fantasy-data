@@ -14,7 +14,7 @@ player_id_sr,name,position,until
 00-0039874,Jaylen Wright,RB,3
 00-0041523,Caleb Douglas,WR,6
 00-0041496,Jonah Coleman,RB,6
-00-0034351,Dallas Goedert,TE,14
+00-0034351,Dallas Goedert,TE,15
 00-0039146,Jayden Reed,WR,18
 00-0039344,Jonathon Brooks,RB,12
 00-0040691,Jaxson Dart,QB,18
@@ -47,7 +47,7 @@ player_id_sr,name,position,until
 00-0037746,Brian Robinson Jr.,RB,15
 00-0035228,Kyler Murray,QB,11
 00-0037157,Bam Knight,RB,14
-00-0031408,Mike Evans,WR,10
+00-0031408,Mike Evans,WR,16
 00-0035676,A.J. Brown,WR,15
 00-0035685,David Montgomery,RB,18
 00-0037740,Garrett Wilson,WR,9
@@ -65,7 +65,7 @@ player_id_sr,name,position,until
 00-0034775,Christian Kirk,WR,15
 00-0035229,T.J. Hockenson,TE,10
 00-0030565,Geno Smith,QB,10
-00-0031236,Brandin Cooks,WR,14
+00-0031236,Brandin Cooks,WR,15
 00-0040583,Woody Marks,RB,11
 00-0038117,Wan'Dale Robinson,WR,18
 00-0038128,Malik Willis,QB,15
@@ -121,7 +121,7 @@ player_id_sr,name,position,until
 00-0041037,Denzel Boston,WR,14
 00-0039139,Jahmyr Gibbs,RB,14
 00-0038996,Tucker Kraft,TE,18
-00-0031610,Darren Waller,TE,14
+00-0031610,Darren Waller,TE,15
 00-0039364,Sione Vaki,RB,14
 00-0033921,Chris Godwin Jr.,WR,14
 00-0041125,Seth McGowan,RB,14
@@ -129,3 +129,5 @@ player_id_sr,name,position,until
 00-0040215,Gavin Bartholomew,TE,15
 00-0038611,Chris Rodriguez Jr.,RB,14
 00-0040131,Kyle Williams,WR,14
+00-0036971,Trevor Lawrence,QB,15
+00-0040024,Darius Cooper,WR,15
