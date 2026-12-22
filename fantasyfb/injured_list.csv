@@ -4,7 +4,7 @@ player_id_sr,name,position,until
 00-0038977,Tank Dell,WR,5
 00-0041035,De'Zhaun Stribling,WR,15
 00-0041561,Carson Beck,QB,14
-00-0038041,Jake Ferguson,TE,14
+00-0038041,Jake Ferguson,TE,15
 00-0040870,Ja'Kobi Lane,WR,6
 00-0036139,Rico Dowdle,RB,13
 00-0037664,Alec Pierce,WR,18
@@ -54,7 +54,7 @@ player_id_sr,name,position,until
 00-0040715,Cam Skattebo,RB,13
 00-0038393,Dontayvion Wicks,WR,15
 00-0039032,Tyjae Spears,RB,15
-00-0041438,Carnell Tate,WR,9
+00-0041438,Carnell Tate,WR,15
 00-0040236,Kyle Monangai,RB,9
 00-0037247,George Pickens,WR,9
 00-0035700,Josh Jacobs,RB,12
@@ -76,7 +76,7 @@ player_id_sr,name,position,until
 00-0038104,Tyquan Thornton,WR,18
 00-0036290,Cole Kmet,TE,18
 00-0039849,Marvin Harrison Jr.,WR,11
-00-0041568,Ty Simpson,QB,14
+00-0041568,Ty Simpson,QB,15
 00-0038933,Dalton Kincaid,TE,11
 00-0038134,Kenneth Walker III,RB,12
 00-0039451,Isaiah Williams,WR,11
@@ -108,7 +108,7 @@ player_id_sr,name,position,until
 00-0039811,MarShawn Lloyd,RB,15
 00-0040506,Myles Price,WR,14
 00-0039847,Theo Johnson,TE,14
-00-0032950,Carson Wentz,QB,14
+00-0032950,Carson Wentz,QB,15
 00-0038794,Jaleel McLaughlin,RB,14
 00-0040198,Ollie Gordon II,RB,15
 00-0040784,Quinshon Judkins,RB,16
@@ -127,8 +127,6 @@ player_id_sr,name,position,until
 00-0036971,Trevor Lawrence,QB,15
 00-0040024,Darius Cooper,WR,15
 00-0037197,Isiah Pacheco,RB,16
-00-0035710,Daniel Jones,QB,18
-00-0023459,Aaron Rodgers,QB,18
 00-0039361,Bucky Irving,RB,16
 00-0031408,Mike Evans,WR,15
 00-0041027,Jeremiyah Love,RB,15
@@ -136,3 +134,10 @@ player_id_sr,name,position,until
 00-0039165,Zach Charbonnet,RB,15
 00-0036309,Darnell Mooney,WR,15
 00-0036261,Brandon Aiyuk,WR,18
+00-0036963,Amon-Ra St. Brown,WR,15
+00-0037238,Drake London,WR,15
+00-0037742,Treylon Burks,WR,15
+00-0034771,Mason Rudolph,QB,15
+00-0040729,Jack Bech,WR,15
+00-0039577,Kedon Slovis,QB,15
+00-0026300,Josh Johnson,QB,15
